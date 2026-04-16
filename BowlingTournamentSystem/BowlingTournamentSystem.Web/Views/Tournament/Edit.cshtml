@@ -1,0 +1,100 @@
+﻿@model BowlingTournamentSystem.Web.Models.ViewModels.EditTournamentViewModel
+@{
+    ViewData["Title"] = "Edit Tournament";
+}
+
+<h1>Edit Tournament</h1>
+
+<form asp-action="Edit" method="post" id="editTournamentForm">
+    <input type="hidden" asp-for="TournamentId" />
+
+    <div class="mb-3">
+        <label asp-for="Name" class="form-label">Tournament Name</label>
+        <input asp-for="Name" class="form-control" required />
+        <span asp-validation-for="Name" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="TournamentDate" class="form-label">Date and Time</label>
+        <input asp-for="TournamentDate" type="datetime-local" class="form-control" required />
+        <span asp-validation-for="TournamentDate" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Location" class="form-label">Location</label>
+        <input asp-for="Location" class="form-control" required />
+        <span asp-validation-for="Location" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Capacity" class="form-label">Maximum Teams</label>
+        <input asp-for="Capacity" type="number" class="form-control" required min="1" />
+        <span asp-validation-for="Capacity" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3 form-check">
+        <input asp-for="RegistrationOpen" class="form-check-input" />
+        <label asp-for="RegistrationOpen" class="form-check-label">Open for Registration</label>
+    </div>
+
+    <div class="card mb-3">
+        <div class="card-header">
+            <h5>Division Capacities</h5>
+            <small class="text-muted">Set limits for specific divisions. Leave empty for no division limits.</small>
+        </div>
+        <div class="card-body">
+            <div id="divisionCapacitiesContainer">
+                @for (int i = 0; i < Model.DivisionCapacities.Count; i++)
+                {
+                    <div class="row mb-2 division-row">
+                        <div class="col-md-5">
+                            <input type="text" name="DivisionCapacities[@i].DivisionName" class="form-control" placeholder="Division Name" value="@Model.DivisionCapacities[i].DivisionName" />
+                        </div>
+                        <div class="col-md-4">
+                            <input type="number" name="DivisionCapacities[@i].Capacity" class="form-control" placeholder="Capacity" min="1" value="@Model.DivisionCapacities[i].Capacity" />
+                        </div>
+                        <div class="col-md-3">
+                            <button type="button" class="btn btn-danger btn-sm remove-division">Remove</button>
+                        </div>
+                    </div>
+                }
+            </div>
+            <button type="button" id="addDivisionBtn" class="btn btn-secondary btn-sm mt-2">+ Add Division Capacity</button>
+        </div>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Save Changes</button>
+    <a asp-action="Details" asp-route-id="@Model.TournamentId" class="btn btn-secondary">Cancel</a>
+</form>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+    <script>
+        let divisionIndex = @Model.DivisionCapacities.Count;
+        document.getElementById('addDivisionBtn').addEventListener('click', function() {
+            const container = document.getElementById('divisionCapacitiesContainer');
+            const newRow = document.createElement('div');
+            newRow.className = 'row mb-2 division-row';
+            newRow.innerHTML = `
+                <div class="col-md-5">
+                    <input type="text" name="DivisionCapacities[${divisionIndex}].DivisionName" class="form-control" placeholder="Division Name" />
+                </div>
+                <div class="col-md-4">
+                    <input type="number" name="DivisionCapacities[${divisionIndex}].Capacity" class="form-control" placeholder="Capacity" min="1" />
+                </div>
+                <div class="col-md-3">
+                    <button type="button" class="btn btn-danger btn-sm remove-division">Remove</button>
+                </div>
+            `;
+            container.appendChild(newRow);
+            divisionIndex++;
+        });
+        document.addEventListener('click', function(e) {
+            if (e.target.classList.contains('remove-division')) {
+                e.target.closest('.division-row').remove();
+            }
+        });
+    </script>
+}

@@ -1,0 +1,48 @@
+﻿@model BowlingTournamentSystem.Web.Models.ViewModels.AddPlayerViewModel
+@{
+    ViewData["Title"] = "Add Player";
+}
+
+<h1>Add Player to Team</h1>
+
+<form asp-action="AddPlayer" method="post">
+    <input type="hidden" asp-for="TeamId" />
+
+    <div class="mb-3">
+        <label asp-for="PlayerName" class="form-label">Player Name</label>
+        <input asp-for="PlayerName" class="form-control" required />
+        <span asp-validation-for="PlayerName" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Email" class="form-label">Email</label>
+        <input asp-for="Email" type="email" class="form-control" required />
+        <span asp-validation-for="Email" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="City" class="form-label">City</label>
+        <input asp-for="City" class="form-control" required />
+        <span asp-validation-for="City" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Province" class="form-label">Province</label>
+        <input asp-for="Province" class="form-control" required maxlength="2" placeholder="ON" />
+        <span asp-validation-for="Province" class="text-danger"></span>
+    </div>
+
+    @if (!string.IsNullOrEmpty(Model.Message))
+    {
+        <div class="alert alert-danger">@Model.Message</div>
+    }
+
+    <button type="submit" class="btn btn-primary">Add Player</button>
+    <a asp-action="Details" asp-route-id="@Model.TeamId" class="btn btn-secondary">Cancel</a>
+</form>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

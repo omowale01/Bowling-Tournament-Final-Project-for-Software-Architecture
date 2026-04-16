@@ -1,0 +1,264 @@
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\appsettings.Development.json
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\appsettings.json
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\BowlingTournamentSystem.Web.staticwebassets.runtime.json
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\BowlingTournamentSystem.Web.staticwebassets.endpoints.json
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\BowlingTournamentSystem.Web.exe
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\BowlingTournamentSystem.Web.deps.json
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\BowlingTournamentSystem.Web.runtimeconfig.json
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\BowlingTournamentSystem.Web.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\BowlingTournamentSystem.Web.pdb
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\Humanizer.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\Microsoft.Data.Sqlite.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Sqlite.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\Mono.TextTemplating.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\SQLitePCLRaw.batteries_v2.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\SQLitePCLRaw.core.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\SQLitePCLRaw.provider.e_sqlite3.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\System.CodeDom.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\System.Composition.Convention.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\System.Composition.Hosting.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\System.Composition.Runtime.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\System.Composition.TypedParts.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\runtimes\browser-wasm\nativeassets\net8.0\e_sqlite3.a
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\runtimes\linux-arm\native\libe_sqlite3.so
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\runtimes\linux-arm64\native\libe_sqlite3.so
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\runtimes\linux-armel\native\libe_sqlite3.so
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\runtimes\linux-mips64\native\libe_sqlite3.so
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\runtimes\linux-s390x\native\libe_sqlite3.so
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\runtimes\linux-x64\native\libe_sqlite3.so
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\runtimes\linux-x86\native\libe_sqlite3.so
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\runtimes\win-arm\native\e_sqlite3.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\runtimes\win-arm64\native\e_sqlite3.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\runtimes\win-x64\native\e_sqlite3.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\runtimes\win-x86\native\e_sqlite3.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\BowlingTournamentSystem.App.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\BowlingTournamentSystem.App.pdb
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\obj\Debug\net8.0\BowlingTournamentSystem.Web.csproj.AssemblyReference.cache
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\obj\Debug\net8.0\BowlingTournamentSystem.Web.GeneratedMSBuildEditorConfig.editorconfig
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\obj\Debug\net8.0\BowlingTournamentSystem.Web.AssemblyInfoInputs.cache
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\obj\Debug\net8.0\BowlingTournamentSystem.Web.AssemblyInfo.cs
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\obj\Debug\net8.0\BowlingTournamentSystem.Web.csproj.CoreCompileInputs.cache
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\obj\Debug\net8.0\BowlingTournamentSystem.Web.MvcApplicationPartsAssemblyInfo.cache
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\obj\Debug\net8.0\BowlingTournamentSystem.Web.RazorAssemblyInfo.cache
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\obj\Debug\net8.0\BowlingTournamentSystem.Web.RazorAssemblyInfo.cs
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\obj\Debug\net8.0\scopedcss\bundle\BowlingTournamentSystem.Web.styles.css
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\obj\Debug\net8.0\scopedcss\projectbundle\BowlingTournamentSystem.Web.bundle.scp.css
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\obj\Debug\net8.0\staticwebassets.build.json
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\obj\Debug\net8.0\staticwebassets.development.json
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\obj\Debug\net8.0\BowlingT.2B318EA2.Up2Date
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\obj\Debug\net8.0\BowlingTournamentSystem.Web.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\obj\Debug\net8.0\refint\BowlingTournamentSystem.Web.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\obj\Debug\net8.0\BowlingTournamentSystem.Web.pdb
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\obj\Debug\net8.0\BowlingTournamentSystem.Web.genruntimeconfig.cache
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\obj\Debug\net8.0\ref\BowlingTournamentSystem.Web.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.Web\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\appsettings.json
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\BowlingTournamentSystem.Web.staticwebassets.runtime.json
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\BowlingTournamentSystem.Web.staticwebassets.endpoints.json
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\BowlingTournamentSystem.Web.exe
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\BowlingTournamentSystem.Web.deps.json
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\BowlingTournamentSystem.Web.runtimeconfig.json
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\BowlingTournamentSystem.Web.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\BowlingTournamentSystem.Web.pdb
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\Humanizer.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\Microsoft.Data.Sqlite.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Sqlite.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\Mono.TextTemplating.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\SQLitePCLRaw.batteries_v2.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\SQLitePCLRaw.core.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\SQLitePCLRaw.provider.e_sqlite3.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\System.CodeDom.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\System.Composition.Convention.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\System.Composition.Hosting.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\System.Composition.Runtime.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\System.Composition.TypedParts.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\runtimes\browser-wasm\nativeassets\net8.0\e_sqlite3.a
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\runtimes\linux-arm\native\libe_sqlite3.so
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\runtimes\linux-arm64\native\libe_sqlite3.so
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\runtimes\linux-armel\native\libe_sqlite3.so
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\runtimes\linux-mips64\native\libe_sqlite3.so
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\runtimes\linux-s390x\native\libe_sqlite3.so
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\runtimes\linux-x64\native\libe_sqlite3.so
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\runtimes\linux-x86\native\libe_sqlite3.so
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\runtimes\win-arm\native\e_sqlite3.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\runtimes\win-arm64\native\e_sqlite3.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\runtimes\win-x64\native\e_sqlite3.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\runtimes\win-x86\native\e_sqlite3.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\BowlingTournamentSystem.App.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\bin\Debug\net8.0\BowlingTournamentSystem.App.pdb
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\obj\Debug\net8.0\BowlingTournamentSystem.Web.csproj.AssemblyReference.cache
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\obj\Debug\net8.0\BowlingTournamentSystem.Web.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\obj\Debug\net8.0\BowlingTournamentSystem.Web.AssemblyInfoInputs.cache
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\obj\Debug\net8.0\BowlingTournamentSystem.Web.AssemblyInfo.cs
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\obj\Debug\net8.0\BowlingTournamentSystem.Web.csproj.CoreCompileInputs.cache
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\obj\Debug\net8.0\BowlingTournamentSystem.Web.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\obj\Debug\net8.0\BowlingTournamentSystem.Web.RazorAssemblyInfo.cache
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\obj\Debug\net8.0\BowlingTournamentSystem.Web.RazorAssemblyInfo.cs
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\obj\Debug\net8.0\scopedcss\bundle\BowlingTournamentSystem.Web.styles.css
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\obj\Debug\net8.0\scopedcss\projectbundle\BowlingTournamentSystem.Web.bundle.scp.css
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\obj\Debug\net8.0\BowlingT.2B318EA2.Up2Date
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\obj\Debug\net8.0\BowlingTournamentSystem.Web.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\obj\Debug\net8.0\refint\BowlingTournamentSystem.Web.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\obj\Debug\net8.0\BowlingTournamentSystem.Web.pdb
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\obj\Debug\net8.0\BowlingTournamentSystem.Web.genruntimeconfig.cache
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.Web\obj\Debug\net8.0\ref\BowlingTournamentSystem.Web.dll

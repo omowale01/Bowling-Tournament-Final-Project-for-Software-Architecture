@@ -1,0 +1,32 @@
+﻿@model BowlingTournamentSystem.Web.Models.ViewModels.EditTeamViewModel
+@{
+    ViewData["Title"] = "Edit Team";
+}
+
+<h1>Edit Team</h1>
+
+<form asp-action="Edit" method="post">
+    <input type="hidden" asp-for="TeamId" />
+
+    <div class="mb-3">
+        <label asp-for="TeamName" class="form-label">Team Name</label>
+        <input asp-for="TeamName" class="form-control" required />
+        <span asp-validation-for="TeamName" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="DivisionId" class="form-label">Division (Optional)</label>
+        <input asp-for="DivisionId" class="form-control" placeholder="e.g., A, B, C" />
+        <span asp-validation-for="DivisionId" class="text-danger"></span>
+        <small class="text-muted">This is an optional division identifier for team organization</small>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Save Changes</button>
+    <a asp-action="Details" asp-route-id="@Model.TeamId" class="btn btn-secondary">Cancel</a>
+</form>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

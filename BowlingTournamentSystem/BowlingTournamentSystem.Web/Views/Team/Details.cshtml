@@ -1,0 +1,152 @@
+﻿@model BowlingTournamentSystem.App.Domain.Entities.Team
+@{
+    ViewData["Title"] = Model.TeamName;
+
+    var paymentStatus = ViewData["PaymentStatus"]?.ToString() ?? "Unpaid";
+    var isPaid = paymentStatus == "Paid";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h1>@Model.TeamName</h1>
+    <div>
+        <a asp-action="Edit" asp-route-id="@Model.TeamId" class="btn btn-warning">Edit Team</a>
+
+        @if (isPaid)
+        {
+            <form asp-action="MarkAsUnpaid" asp-route-id="@Model.TeamId" method="post" class="d-inline">
+                @Html.AntiForgeryToken()
+                <button type="submit" class="btn btn-warning" onclick="return confirm('Are you sure you want to mark this team as unpaid? This will cancel any confirmed registrations.')">
+                    Mark as Unpaid
+                </button>
+            </form>
+        }
+        else
+        {
+            <form asp-action="MarkAsPaid" asp-route-id="@Model.TeamId" method="post" class="d-inline">
+                @Html.AntiForgeryToken()
+                <button type="submit" class="btn btn-success" @(Model.HasExactlyFourPlayers() ? "" : "disabled")
+                        title="@(Model.HasExactlyFourPlayers() ? "Click to mark as paid" : "Team must have exactly 4 players before marking as paid")">
+                    Mark as Paid
+                </button>
+            </form>
+        }
+
+        <a asp-action="Index" class="btn btn-secondary">Back to List</a>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-md-6">
+        <div class="card mb-4">
+            <div class="card-header">
+                <h5>Team Details</h5>
+            </div>
+            <div class="card-body">
+                <dl class="row">
+                    <dt class="col-sm-4">Team Name:</dt>
+                    <dd class="col-sm-8">@Model.TeamName</dd>
+
+                    <dt class="col-sm-4">Division:</dt>
+                    <dd class="col-sm-8">@(Model.DivisionId ?? "N/A")</dd>
+
+                    <dt class="col-sm-4">Player Count:</dt>
+                    <dd class="col-sm-8">
+                        @Model.PlayerCount / 4
+                      
+                    </dd>
+
+                    <dt class="col-sm-4">Payment Status:</dt>
+                    <dd class="col-sm-8">
+                        @if (isPaid)
+                        {
+                            <span class="badge bg-success fs-6 p-2">PAID</span>
+                        }
+                        else
+                        {
+                            <span class="badge bg-warning fs-6 p-2">UNPAID</span>
+                        }
+                    </dd>
+
+                    <dt class="col-sm-4">Registration Status:</dt>
+                    <dd class="col-sm-8">
+                        @if (Model.HasExactlyFourPlayers() && isPaid)
+                        {
+                            <span class="badge bg-success">Ready to Register</span>
+                        }
+                        else if (Model.HasExactlyFourPlayers() && !isPaid)
+                        {
+                            <span class="badge bg-warning">Needs Payment</span>
+                        }
+                        else
+                        {
+                            <span class="badge bg-secondary">Incomplete Team</span>
+                        }
+                    </dd>
+
+                    <dt class="col-sm-4">Created:</dt>
+                    <dd class="col-sm-8">@Model.CreatedAt.ToString("yyyy-MM-dd HH:mm")</dd>
+
+                    @if (Model.UpdatedAt.HasValue)
+                    {
+                        <dt class="col-sm-4">Last Updated:</dt>
+                        <dd class="col-sm-8">@Model.UpdatedAt.Value.ToString("yyyy-MM-dd HH:mm")</dd>
+                    }
+                </dl>
+            </div>
+        </div>
+
+        @if (!Model.HasExactlyFourPlayers())
+        {
+            <div class="alert alert-warning">
+                <strong>Team Incomplete!</strong> This team needs @(4 - Model.PlayerCount) more player(s) before it can register for tournaments.
+            </div>
+        }
+        
+    </div>
+
+    <div class="col-md-6">
+        <div class="card">
+            <div class="card-header d-flex justify-content-between align-items-center">
+                <h5>Players (@Model.Players.Count / 4)</h5>
+                @if (Model.PlayerCount < 4)
+                {
+                    <a asp-action="AddPlayer" asp-route-id="@Model.TeamId" class="btn btn-sm btn-primary">+ Add Player</a>
+                }
+            </div>
+            <div class="card-body">
+                @if (!Model.Players.Any())
+                {
+                    <p class="text-muted text-center">No players on this team. Click "Add Player" to get started!</p>
+                }
+                else
+                {
+                    <div class="list-group">
+                        @foreach (var player in Model.Players.OrderBy(p => p.PlayerName))
+                        {
+                            <div class="list-group-item">
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <div>
+                                        <strong>@player.PlayerName</strong><br />
+                                        <small class="text-muted">
+                                            @player.Email<br />
+                                            @player.City, @player.Province
+                                        </small>
+                                    </div>
+                                    <form asp-action="RemovePlayer" method="post" class="d-inline">
+                                        @Html.AntiForgeryToken()
+                                        <input type="hidden" name="teamId" value="@Model.TeamId" />
+                                        <input type="hidden" name="playerId" value="@player.PlayerId" />
+                                        <button type="submit" class="btn btn-sm btn-danger"
+                                                onclick="return confirm('Remove @player.PlayerName from this team?')">
+                                            Remove
+                                        </button>
+                                    </form>
+                                </div>
+                            </div>
+                        }
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
+</div>

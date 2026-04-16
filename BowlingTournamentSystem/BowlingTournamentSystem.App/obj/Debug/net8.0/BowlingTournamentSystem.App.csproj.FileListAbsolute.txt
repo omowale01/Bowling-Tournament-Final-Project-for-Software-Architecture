@@ -1,0 +1,28 @@
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.App\bin\Debug\net8.0\BowlingTournamentSystem.App.deps.json
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.App\bin\Debug\net8.0\BowlingTournamentSystem.App.runtimeconfig.json
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.App\bin\Debug\net8.0\BowlingTournamentSystem.App.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.App\bin\Debug\net8.0\BowlingTournamentSystem.App.pdb
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.App\obj\Debug\net8.0\BowlingTournamentSystem.App.csproj.AssemblyReference.cache
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.App\obj\Debug\net8.0\BowlingTournamentSystem.App.GeneratedMSBuildEditorConfig.editorconfig
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.App\obj\Debug\net8.0\BowlingTournamentSystem.App.AssemblyInfoInputs.cache
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.App\obj\Debug\net8.0\BowlingTournamentSystem.App.AssemblyInfo.cs
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.App\obj\Debug\net8.0\BowlingTournamentSystem.App.csproj.CoreCompileInputs.cache
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.App\obj\Debug\net8.0\BowlingTournamentSystem.App.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.App\obj\Debug\net8.0\refint\BowlingTournamentSystem.App.dll
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.App\obj\Debug\net8.0\BowlingTournamentSystem.App.pdb
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.App\obj\Debug\net8.0\BowlingTournamentSystem.App.genruntimeconfig.cache
+C:\NBCC\2nd Year\Semester 2\Applied Software Architecture\BowlingTournamentSystem\BowlingTournamentSystem.App\obj\Debug\net8.0\ref\BowlingTournamentSystem.App.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.App\bin\Debug\net8.0\BowlingTournamentSystem.App.deps.json
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.App\bin\Debug\net8.0\BowlingTournamentSystem.App.runtimeconfig.json
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.App\bin\Debug\net8.0\BowlingTournamentSystem.App.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.App\bin\Debug\net8.0\BowlingTournamentSystem.App.pdb
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.App\obj\Debug\net8.0\BowlingTournamentSystem.App.csproj.AssemblyReference.cache
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.App\obj\Debug\net8.0\BowlingTournamentSystem.App.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.App\obj\Debug\net8.0\BowlingTournamentSystem.App.AssemblyInfoInputs.cache
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.App\obj\Debug\net8.0\BowlingTournamentSystem.App.AssemblyInfo.cs
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.App\obj\Debug\net8.0\BowlingTournamentSystem.App.csproj.CoreCompileInputs.cache
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.App\obj\Debug\net8.0\BowlingTournamentSystem.App.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.App\obj\Debug\net8.0\refint\BowlingTournamentSystem.App.dll
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.App\obj\Debug\net8.0\BowlingTournamentSystem.App.pdb
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.App\obj\Debug\net8.0\BowlingTournamentSystem.App.genruntimeconfig.cache
+C:\Users\Dell\OneDrive\Documents\applied software\BowlingTournamentSystem\BowlingTournamentSystem.App\obj\Debug\net8.0\ref\BowlingTournamentSystem.App.dll

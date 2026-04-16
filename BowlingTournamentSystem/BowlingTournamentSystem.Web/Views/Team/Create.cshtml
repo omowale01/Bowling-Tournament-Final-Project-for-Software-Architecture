@@ -1,0 +1,35 @@
+﻿@model BowlingTournamentSystem.Web.Models.ViewModels.CreateTeamViewModel
+@{
+    ViewData["Title"] = "Create Team";
+}
+
+<h1>Create Team</h1>
+
+<form asp-action="Create" method="post">
+    <div class="mb-3">
+        <label asp-for="TeamName" class="form-label">Team Name</label>
+        <input asp-for="TeamName" class="form-control" required />
+        <span asp-validation-for="TeamName" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="DivisionId" class="form-label">Division (Optional)</label>
+        <input asp-for="DivisionId" class="form-control" placeholder="e.g., A, B, C" />
+        <span asp-validation-for="DivisionId" class="text-danger"></span>
+        <small class="text-muted">This is an optional division identifier for team organization</small>
+    </div>
+
+    @if (!string.IsNullOrEmpty(Model.Message))
+    {
+        <div class="alert alert-danger">@Model.Message</div>
+    }
+
+    <button type="submit" class="btn btn-primary">Create</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+</form>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

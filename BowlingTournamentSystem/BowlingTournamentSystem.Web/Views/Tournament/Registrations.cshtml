@@ -1,0 +1,106 @@
+﻿@model List<BowlingTournamentSystem.App.ViewModels.RegistrationListViewModel>
+@{
+    ViewData["Title"] = $"Registrations - {ViewData["TournamentName"]}";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h1>Registrations for @ViewData["TournamentName"]</h1>
+    <div>
+        <a asp-action="Details" asp-route-id="@ViewData["TournamentId"]" class="btn btn-secondary">Back to Tournament</a>
+        <a asp-action="Summary" asp-route-id="@ViewData["TournamentId"]" class="btn btn-info">View Summary</a>
+    </div>
+</div>
+
+@if (!Model.Any())
+{
+    <div class="alert alert-info">No registrations for this tournament.</div>
+}
+else
+{
+    <div class="card">
+        <div class="card-header">
+            <h5>All Registrations (Order by registration time)</h5>
+        </div>
+        <div class="card-body">
+            <table class="table table-striped">
+                <thead>
+                    <tr>
+                        <th>Registration #</th>
+                        <th>Team Name</th>
+                        <th>Division</th>
+                        <th>Registered On</th>
+                        <th>Status</th>
+                        <th>Payment Status</th>
+                        <th>Waitlist Position</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var reg in Model)
+                    {
+                        <tr>
+                            <td>@reg.RegistrationId</td>
+                            <td>@reg.TeamName</td>
+                            <td><span class="badge bg-secondary">@reg.DivisionName</span></td>
+                            <td>@reg.RegisteredOn.ToString("yyyy-MM-dd HH:mm")</td>
+                            <td>
+                                @if (reg.Status == "Confirmed")
+                                {
+                                    <span class="badge bg-success">Confirmed</span>
+                                }
+                                else if (reg.Status == "Pending")
+                                {
+                                    <span class="badge bg-warning">Pending</span>
+                                }
+                                else
+                                {
+                                    <span class="badge bg-secondary">@reg.Status</span>
+                                }
+                            </td>
+                            <td>
+                                @if (reg.PaymentStatus == "Paid")
+                                {
+                                    <span class="badge bg-success">Paid</span>
+                                }
+                                else
+                                {
+                                    <span class="badge bg-warning">Unpaid</span>
+                                }
+                            </td>
+                            <td>
+                                @if (reg.WaitlistPosition.HasValue)
+                                {
+                                    <span class="badge bg-info">#@reg.WaitlistPosition</span>
+                                }
+                                else
+                                {
+                                    <span>—</span>
+                                }
+                            </td>
+                            <td>
+                                @if (reg.CanCancel)
+                                {
+                                    <form asp-action="CancelRegistration" method="post" class="d-inline">
+                                        @Html.AntiForgeryToken()
+                                        <input type="hidden" name="registrationId" value="@reg.RegistrationId" />
+                                        <input type="hidden" name="tournamentId" value="@ViewData["TournamentId"]" />
+                                        <button type="submit" class="btn btn-sm btn-danger" onclick="return confirm('Cancel this registration?')">Cancel</button>
+                                    </form>
+                                }
+                                @if (reg.CanConfirm)
+                                {
+                                    <form asp-action="ConfirmRegistration" method="post" class="d-inline">
+                                        @Html.AntiForgeryToken()
+                                        <input type="hidden" name="registrationId" value="@reg.RegistrationId" />
+                                        <input type="hidden" name="tournamentId" value="@ViewData["TournamentId"]" />
+                                        <button type="submit" class="btn btn-sm btn-success">Confirm</button>
+                                    </form>
+                                }
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+}

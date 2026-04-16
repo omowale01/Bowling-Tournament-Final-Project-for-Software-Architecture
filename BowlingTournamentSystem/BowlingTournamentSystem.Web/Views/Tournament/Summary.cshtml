@@ -1,0 +1,124 @@
+﻿@model BowlingTournamentSystem.App.ViewModels.TournamentSummaryViewModel
+@{
+    ViewData["Title"] = $"Summary - {Model.Name}";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h1>Tournament Summary: @Model.Name</h1>
+    <div>
+        <a asp-action="Details" asp-route-id="@Model.TournamentId" class="btn btn-secondary">Back to Tournament</a>
+        <a asp-action="Registrations" asp-route-id="@Model.TournamentId" class="btn btn-info">View Registrations</a>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-md-6">
+        <div class="card mb-4">
+            <div class="card-header bg-primary text-white">
+                <h5>Tournament Information</h5>
+            </div>
+            <div class="card-body">
+                <dl class="row">
+                    <dt class="col-sm-4">Date:</dt>
+                    <dd class="col-sm-8">@Model.DisplayDate</dd>
+                    <dt class="col-sm-4">Location:</dt>
+                    <dd class="col-sm-8">@Model.Location</dd>
+                    <dt class="col-sm-4">Capacity:</dt>
+                    <dd class="col-sm-8">@Model.Capacity teams</dd>
+                    <dt class="col-sm-4">Fill Rate:</dt>
+                    <dd class="col-sm-8">
+                        <div class="progress">
+                            <div class="progress-bar" style="width: @Model.PercentFull%">
+                                @Model.PercentFull.ToString("F1")%
+                            </div>
+                        </div>
+                    </dd>
+                </dl>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-6">
+        <div class="card mb-4">
+            <div class="card-header bg-success text-white">
+                <h5>Registration Statistics</h5>
+            </div>
+            <div class="card-body">
+                <dl class="row">
+                    <dt class="col-sm-6">Confirmed Registrations:</dt>
+                    <dd class="col-sm-6">@Model.ConfirmedRegistrations</dd>
+
+                    <dt class="col-sm-6">Pending Registrations:</dt>
+                    <dd class="col-sm-6">@Model.PendingRegistrations</dd>
+
+                    <dt class="col-sm-6">Waitlist:</dt>
+                    <dd class="col-sm-6">@Model.WaitlistCount</dd>
+
+                    <dt class="col-sm-6">Available Spots:</dt>
+                    <dd class="col-sm-6">@Model.AvailableSpots</dd>
+
+                    <hr />
+
+                    <dt class="col-sm-6">Paid Teams:</dt>
+                    <dd class="col-sm-6">@Model.PaidRegistrations</dd>
+
+                    <dt class="col-sm-6">Unpaid Teams:</dt>
+                    <dd class="col-sm-6">@Model.UnpaidRegistrations</dd>
+                </dl>
+            </div>
+        </div>
+    </div>
+</div>
+
+@if (Model.DivisionSummaries.Any())
+{
+    <div class="row">
+        <div class="col-12">
+            <div class="card">
+                <div class="card-header bg-info text-white">
+                    <h5>Division Breakdown</h5>
+                </div>
+                <div class="card-body">
+                    <table class="table table-striped">
+                        <thead>
+                            <tr>
+                                <th>Division</th>
+                                <th>Capacity</th>
+                                <th>Registered</th>
+                                <th>Available</th>
+                                
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var div in Model.DivisionSummaries)
+                            {
+                                <tr>
+                                    <td><strong>@div.DivisionName</strong></td>
+                                    <td>@div.Capacity</td>
+                                    <td>@div.CurrentCount</td>
+                                    <td>@(div.Capacity - div.CurrentCount)</td>
+                                    
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+}
+
+<div class="row mt-4">
+    <div class="col-12">
+        <div class="card">
+            <div class="card-header bg-secondary text-white">
+                <h5>Quick Actions</h5>
+            </div>
+            <div class="card-body">
+                <a asp-action="Registrations" asp-route-id="@Model.TournamentId" class="btn btn-primary">Manage Registrations</a>
+                <a asp-action="Waitlist" asp-route-id="@Model.TournamentId" class="btn btn-warning">View Waitlist</a>
+                <a asp-action="Details" asp-route-id="@Model.TournamentId" class="btn btn-secondary">View Tournament</a>
+            </div>
+        </div>
+    </div>
+</div>

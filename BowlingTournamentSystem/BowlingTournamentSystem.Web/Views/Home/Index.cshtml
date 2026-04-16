@@ -1,0 +1,38 @@
+﻿@{
+    ViewData["Title"] = "Home";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Welcome to Bowling Tournament System</h1>
+    <p class="lead">Manage tournaments, teams, and registrations with ease.</p>
+
+    <div class="row mt-5">
+        <div class="col-md-4">
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title">Tournaments</h5>
+                    <p class="card-text">View and manage bowling tournaments.</p>
+                    <a asp-controller="Tournament" asp-action="Index" class="btn btn-primary">View Tournaments</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title">Teams</h5>
+                    <p class="card-text">Create and manage bowling teams.</p>
+                    <a asp-controller="Team" asp-action="Index" class="btn btn-primary">Manage Teams</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title">Register</h5>
+                    <p class="card-text">Register a team for a tournament.</p>
+                    <a asp-controller="Registration" asp-action="Register" class="btn btn-success">Register Now</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

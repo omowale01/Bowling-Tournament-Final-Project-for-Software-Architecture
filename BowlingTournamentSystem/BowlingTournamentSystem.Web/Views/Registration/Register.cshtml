@@ -1,0 +1,72 @@
+﻿@model BowlingTournamentSystem.Web.Models.ViewModels.RegisterTeamViewModel
+@{
+    ViewData["Title"] = "Register Team";
+}
+
+<h1>Register Team for Tournament</h1>
+
+<form asp-action="Register" method="post" id="registerForm">
+    <div class="mb-3">
+        <label asp-for="TournamentId" class="form-label">Select Tournament</label>
+        <select asp-for="TournamentId" asp-items="Model.Tournaments" class="form-select" required>
+            <option value="">-- Select Tournament --</option>
+        </select>
+        <span asp-validation-for="TournamentId" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="TeamId" class="form-label">Select Team</label>
+        <select asp-for="TeamId" asp-items="Model.Teams" class="form-select" required>
+            <option value="">-- Select Team --</option>
+        </select>
+        <span asp-validation-for="TeamId" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="SelectedDivision" class="form-label">Select Division</label>
+        <select asp-for="SelectedDivision" class="form-select" required>
+            <option value="">-- First select a tournament --</option>
+        </select>
+        <span asp-validation-for="SelectedDivision" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-success">Register Team</button>
+    <a asp-controller="Home" asp-action="Index" class="btn btn-secondary">Cancel</a>
+</form>
+
+@if (!string.IsNullOrEmpty(Model.Message))
+{
+    <div class="alert @(Model.IsSuccess ? "alert-success" : "alert-danger") mt-3">
+        @Model.Message
+        @if (Model.IsSuccess && Model.RegistrationId.HasValue)
+        {
+            <br />
+            <strong>Registration ID: @Model.RegistrationId</strong>
+        }
+    </div>
+}
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script>
+        $('#TournamentId').change(function() {
+            var tournamentId = $(this).val();
+            var divisionSelect = $('#SelectedDivision');
+            if (tournamentId) {
+                $.getJSON('@Url.Action("GetDivisions", "Registration")', { tournamentId: tournamentId }, function(data) {
+                    divisionSelect.empty();
+                    divisionSelect.append('<option value="">-- Select Division --</option>');
+                    $.each(data, function(i, division) {
+                        divisionSelect.append($('<option></option>').val(division.value).text(division.text));
+                    });
+                });
+            } else {
+                divisionSelect.empty();
+                divisionSelect.append('<option value="">-- First select a tournament --</option>');
+            }
+        });
+    </script>
+}

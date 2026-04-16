@@ -1,0 +1,761 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D9BD0E88-6DEF-4D19-A0B1-DD9477D0E70A}|BowlingTournamentSystem.Web\\BowlingTournamentSystem.Web.csproj|c:\\nbcc\\2nd year\\semester 2\\applied software architecture\\bowlingtournamentsystem\\bowlingtournamentsystem.web\\views\\tournament\\summary.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D9BD0E88-6DEF-4D19-A0B1-DD9477D0E70A}|BowlingTournamentSystem.Web\\BowlingTournamentSystem.Web.csproj|solutionrelative:bowlingtournamentsystem.web\\views\\tournament\\summary.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9BD0E88-6DEF-4D19-A0B1-DD9477D0E70A}|BowlingTournamentSystem.Web\\BowlingTournamentSystem.Web.csproj|c:\\nbcc\\2nd year\\semester 2\\applied software architecture\\bowlingtournamentsystem\\bowlingtournamentsystem.web\\views\\team\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D9BD0E88-6DEF-4D19-A0B1-DD9477D0E70A}|BowlingTournamentSystem.Web\\BowlingTournamentSystem.Web.csproj|solutionrelative:bowlingtournamentsystem.web\\views\\team\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEE78C9E-1178-497C-BC06-75C70C3DAE80}|BowlingTournamentSystem.App\\BowlingTournamentSystem.App.csproj|c:\\nbcc\\2nd year\\semester 2\\applied software architecture\\bowlingtournamentsystem\\bowlingtournamentsystem.app\\persistence\\queries\\gettournamentdetailsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEE78C9E-1178-497C-BC06-75C70C3DAE80}|BowlingTournamentSystem.App\\BowlingTournamentSystem.App.csproj|solutionrelative:bowlingtournamentsystem.app\\persistence\\queries\\gettournamentdetailsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEE78C9E-1178-497C-BC06-75C70C3DAE80}|BowlingTournamentSystem.App\\BowlingTournamentSystem.App.csproj|c:\\nbcc\\2nd year\\semester 2\\applied software architecture\\bowlingtournamentsystem\\bowlingtournamentsystem.app\\persistence\\queries\\gettournamentsummaryquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEE78C9E-1178-497C-BC06-75C70C3DAE80}|BowlingTournamentSystem.App\\BowlingTournamentSystem.App.csproj|solutionrelative:bowlingtournamentsystem.app\\persistence\\queries\\gettournamentsummaryquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEE78C9E-1178-497C-BC06-75C70C3DAE80}|BowlingTournamentSystem.App\\BowlingTournamentSystem.App.csproj|c:\\nbcc\\2nd year\\semester 2\\applied software architecture\\bowlingtournamentsystem\\bowlingtournamentsystem.app\\domain\\services\\tournamentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEE78C9E-1178-497C-BC06-75C70C3DAE80}|BowlingTournamentSystem.App\\BowlingTournamentSystem.App.csproj|solutionrelative:bowlingtournamentsystem.app\\domain\\services\\tournamentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9BD0E88-6DEF-4D19-A0B1-DD9477D0E70A}|BowlingTournamentSystem.Web\\BowlingTournamentSystem.Web.csproj|c:\\nbcc\\2nd year\\semester 2\\applied software architecture\\bowlingtournamentsystem\\bowlingtournamentsystem.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9BD0E88-6DEF-4D19-A0B1-DD9477D0E70A}|BowlingTournamentSystem.Web\\BowlingTournamentSystem.Web.csproj|solutionrelative:bowlingtournamentsystem.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEE78C9E-1178-497C-BC06-75C70C3DAE80}|BowlingTournamentSystem.App\\BowlingTournamentSystem.App.csproj|c:\\nbcc\\2nd year\\semester 2\\applied software architecture\\bowlingtournamentsystem\\bowlingtournamentsystem.app\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEE78C9E-1178-497C-BC06-75C70C3DAE80}|BowlingTournamentSystem.App\\BowlingTournamentSystem.App.csproj|solutionrelative:bowlingtournamentsystem.app\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9BD0E88-6DEF-4D19-A0B1-DD9477D0E70A}|BowlingTournamentSystem.Web\\BowlingTournamentSystem.Web.csproj|c:\\nbcc\\2nd year\\semester 2\\applied software architecture\\bowlingtournamentsystem\\bowlingtournamentsystem.web\\views\\tournament\\waitlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D9BD0E88-6DEF-4D19-A0B1-DD9477D0E70A}|BowlingTournamentSystem.Web\\BowlingTournamentSystem.Web.csproj|solutionrelative:bowlingtournamentsystem.web\\views\\tournament\\waitlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9BD0E88-6DEF-4D19-A0B1-DD9477D0E70A}|BowlingTournamentSystem.Web\\BowlingTournamentSystem.Web.csproj|c:\\nbcc\\2nd year\\semester 2\\applied software architecture\\bowlingtournamentsystem\\bowlingtournamentsystem.web\\views\\tournament\\registrations.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D9BD0E88-6DEF-4D19-A0B1-DD9477D0E70A}|BowlingTournamentSystem.Web\\BowlingTournamentSystem.Web.csproj|solutionrelative:bowlingtournamentsystem.web\\views\\tournament\\registrations.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9BD0E88-6DEF-4D19-A0B1-DD9477D0E70A}|BowlingTournamentSystem.Web\\BowlingTournamentSystem.Web.csproj|c:\\nbcc\\2nd year\\semester 2\\applied software architecture\\bowlingtournamentsystem\\bowlingtournamentsystem.web\\views\\registration\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D9BD0E88-6DEF-4D19-A0B1-DD9477D0E70A}|BowlingTournamentSystem.Web\\BowlingTournamentSystem.Web.csproj|solutionrelative:bowlingtournamentsystem.web\\views\\registration\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9BD0E88-6DEF-4D19-A0B1-DD9477D0E70A}|BowlingTournamentSystem.Web\\BowlingTournamentSystem.Web.csproj|c:\\nbcc\\2nd year\\semester 2\\applied software architecture\\bowlingtournamentsystem\\bowlingtournamentsystem.web\\views\\team\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D9BD0E88-6DEF-4D19-A0B1-DD9477D0E70A}|BowlingTournamentSystem.Web\\BowlingTournamentSystem.Web.csproj|solutionrelative:bowlingtournamentsystem.web\\views\\team\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9BD0E88-6DEF-4D19-A0B1-DD9477D0E70A}|BowlingTournamentSystem.Web\\BowlingTournamentSystem.Web.csproj|c:\\nbcc\\2nd year\\semester 2\\applied software architecture\\bowlingtournamentsystem\\bowlingtournamentsystem.web\\views\\tournament\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D9BD0E88-6DEF-4D19-A0B1-DD9477D0E70A}|BowlingTournamentSystem.Web\\BowlingTournamentSystem.Web.csproj|solutionrelative:bowlingtournamentsystem.web\\views\\tournament\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9BD0E88-6DEF-4D19-A0B1-DD9477D0E70A}|BowlingTournamentSystem.Web\\BowlingTournamentSystem.Web.csproj|c:\\nbcc\\2nd year\\semester 2\\applied software architecture\\bowlingtournamentsystem\\bowlingtournamentsystem.web\\views\\tournament\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D9BD0E88-6DEF-4D19-A0B1-DD9477D0E70A}|BowlingTournamentSystem.Web\\BowlingTournamentSystem.Web.csproj|solutionrelative:bowlingtournamentsystem.web\\views\\tournament\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9BD0E88-6DEF-4D19-A0B1-DD9477D0E70A}|BowlingTournamentSystem.Web\\BowlingTournamentSystem.Web.csproj|c:\\nbcc\\2nd year\\semester 2\\applied software architecture\\bowlingtournamentsystem\\bowlingtournamentsystem.web\\views\\tournament\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D9BD0E88-6DEF-4D19-A0B1-DD9477D0E70A}|BowlingTournamentSystem.Web\\BowlingTournamentSystem.Web.csproj|solutionrelative:bowlingtournamentsystem.web\\views\\tournament\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9BD0E88-6DEF-4D19-A0B1-DD9477D0E70A}|BowlingTournamentSystem.Web\\BowlingTournamentSystem.Web.csproj|c:\\nbcc\\2nd year\\semester 2\\applied software architecture\\bowlingtournamentsystem\\bowlingtournamentsystem.web\\controllers\\registrationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9BD0E88-6DEF-4D19-A0B1-DD9477D0E70A}|BowlingTournamentSystem.Web\\BowlingTournamentSystem.Web.csproj|solutionrelative:bowlingtournamentsystem.web\\controllers\\registrationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9BD0E88-6DEF-4D19-A0B1-DD9477D0E70A}|BowlingTournamentSystem.Web\\BowlingTournamentSystem.Web.csproj|c:\\nbcc\\2nd year\\semester 2\\applied software architecture\\bowlingtournamentsystem\\bowlingtournamentsystem.web\\controllers\\teamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9BD0E88-6DEF-4D19-A0B1-DD9477D0E70A}|BowlingTournamentSystem.Web\\BowlingTournamentSystem.Web.csproj|solutionrelative:bowlingtournamentsystem.web\\controllers\\teamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9BD0E88-6DEF-4D19-A0B1-DD9477D0E70A}|BowlingTournamentSystem.Web\\BowlingTournamentSystem.Web.csproj|c:\\nbcc\\2nd year\\semester 2\\applied software architecture\\bowlingtournamentsystem\\bowlingtournamentsystem.web\\controllers\\tournamentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9BD0E88-6DEF-4D19-A0B1-DD9477D0E70A}|BowlingTournamentSystem.Web\\BowlingTournamentSystem.Web.csproj|solutionrelative:bowlingtournamentsystem.web\\controllers\\tournamentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEE78C9E-1178-497C-BC06-75C70C3DAE80}|BowlingTournamentSystem.App\\BowlingTournamentSystem.App.csproj|c:\\nbcc\\2nd year\\semester 2\\applied software architecture\\bowlingtournamentsystem\\bowlingtournamentsystem.app\\queries\\igettournamentsummaryquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEE78C9E-1178-497C-BC06-75C70C3DAE80}|BowlingTournamentSystem.App\\BowlingTournamentSystem.App.csproj|solutionrelative:bowlingtournamentsystem.app\\queries\\igettournamentsummaryquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEE78C9E-1178-497C-BC06-75C70C3DAE80}|BowlingTournamentSystem.App\\BowlingTournamentSystem.App.csproj|c:\\nbcc\\2nd year\\semester 2\\applied software architecture\\bowlingtournamentsystem\\bowlingtournamentsystem.app\\persistence\\queries\\getregistrationslistquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEE78C9E-1178-497C-BC06-75C70C3DAE80}|BowlingTournamentSystem.App\\BowlingTournamentSystem.App.csproj|solutionrelative:bowlingtournamentsystem.app\\persistence\\queries\\getregistrationslistquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEE78C9E-1178-497C-BC06-75C70C3DAE80}|BowlingTournamentSystem.App\\BowlingTournamentSystem.App.csproj|c:\\nbcc\\2nd year\\semester 2\\applied software architecture\\bowlingtournamentsystem\\bowlingtournamentsystem.app\\queries\\igetregistrationslistquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEE78C9E-1178-497C-BC06-75C70C3DAE80}|BowlingTournamentSystem.App\\BowlingTournamentSystem.App.csproj|solutionrelative:bowlingtournamentsystem.app\\queries\\igetregistrationslistquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEE78C9E-1178-497C-BC06-75C70C3DAE80}|BowlingTournamentSystem.App\\BowlingTournamentSystem.App.csproj|c:\\nbcc\\2nd year\\semester 2\\applied software architecture\\bowlingtournamentsystem\\bowlingtournamentsystem.app\\queries\\igettournamentdetailsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEE78C9E-1178-497C-BC06-75C70C3DAE80}|BowlingTournamentSystem.App\\BowlingTournamentSystem.App.csproj|solutionrelative:bowlingtournamentsystem.app\\queries\\igettournamentdetailsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEE78C9E-1178-497C-BC06-75C70C3DAE80}|BowlingTournamentSystem.App\\BowlingTournamentSystem.App.csproj|c:\\nbcc\\2nd year\\semester 2\\applied software architecture\\bowlingtournamentsystem\\bowlingtournamentsystem.app\\viewmodel\\tournamentsummaryviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEE78C9E-1178-497C-BC06-75C70C3DAE80}|BowlingTournamentSystem.App\\BowlingTournamentSystem.App.csproj|solutionrelative:bowlingtournamentsystem.app\\viewmodel\\tournamentsummaryviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEE78C9E-1178-497C-BC06-75C70C3DAE80}|BowlingTournamentSystem.App\\BowlingTournamentSystem.App.csproj|c:\\nbcc\\2nd year\\semester 2\\applied software architecture\\bowlingtournamentsystem\\bowlingtournamentsystem.app\\viewmodel\\registrationlistviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEE78C9E-1178-497C-BC06-75C70C3DAE80}|BowlingTournamentSystem.App\\BowlingTournamentSystem.App.csproj|solutionrelative:bowlingtournamentsystem.app\\viewmodel\\registrationlistviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEE78C9E-1178-497C-BC06-75C70C3DAE80}|BowlingTournamentSystem.App\\BowlingTournamentSystem.App.csproj|c:\\nbcc\\2nd year\\semester 2\\applied software architecture\\bowlingtournamentsystem\\bowlingtournamentsystem.app\\viewmodel\\waitlistviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEE78C9E-1178-497C-BC06-75C70C3DAE80}|BowlingTournamentSystem.App\\BowlingTournamentSystem.App.csproj|solutionrelative:bowlingtournamentsystem.app\\viewmodel\\waitlistviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEE78C9E-1178-497C-BC06-75C70C3DAE80}|BowlingTournamentSystem.App\\BowlingTournamentSystem.App.csproj|c:\\nbcc\\2nd year\\semester 2\\applied software architecture\\bowlingtournamentsystem\\bowlingtournamentsystem.app\\viewmodel\\registeredteamviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEE78C9E-1178-497C-BC06-75C70C3DAE80}|BowlingTournamentSystem.App\\BowlingTournamentSystem.App.csproj|solutionrelative:bowlingtournamentsystem.app\\viewmodel\\registeredteamviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEE78C9E-1178-497C-BC06-75C70C3DAE80}|BowlingTournamentSystem.App\\BowlingTournamentSystem.App.csproj|c:\\nbcc\\2nd year\\semester 2\\applied software architecture\\bowlingtournamentsystem\\bowlingtournamentsystem.app\\viewmodel\\tournamentdetailsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEE78C9E-1178-497C-BC06-75C70C3DAE80}|BowlingTournamentSystem.App\\BowlingTournamentSystem.App.csproj|solutionrelative:bowlingtournamentsystem.app\\viewmodel\\tournamentdetailsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9BD0E88-6DEF-4D19-A0B1-DD9477D0E70A}|BowlingTournamentSystem.Web\\BowlingTournamentSystem.Web.csproj|c:\\nbcc\\2nd year\\semester 2\\applied software architecture\\bowlingtournamentsystem\\bowlingtournamentsystem.web\\models\\viewmodels\\registerteamviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9BD0E88-6DEF-4D19-A0B1-DD9477D0E70A}|BowlingTournamentSystem.Web\\BowlingTournamentSystem.Web.csproj|solutionrelative:bowlingtournamentsystem.web\\models\\viewmodels\\registerteamviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9BD0E88-6DEF-4D19-A0B1-DD9477D0E70A}|BowlingTournamentSystem.Web\\BowlingTournamentSystem.Web.csproj|c:\\nbcc\\2nd year\\semester 2\\applied software architecture\\bowlingtournamentsystem\\bowlingtournamentsystem.web\\models\\viewmodels\\editteamviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9BD0E88-6DEF-4D19-A0B1-DD9477D0E70A}|BowlingTournamentSystem.Web\\BowlingTournamentSystem.Web.csproj|solutionrelative:bowlingtournamentsystem.web\\models\\viewmodels\\editteamviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9BD0E88-6DEF-4D19-A0B1-DD9477D0E70A}|BowlingTournamentSystem.Web\\BowlingTournamentSystem.Web.csproj|c:\\nbcc\\2nd year\\semester 2\\applied software architecture\\bowlingtournamentsystem\\bowlingtournamentsystem.web\\models\\viewmodels\\createteamviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9BD0E88-6DEF-4D19-A0B1-DD9477D0E70A}|BowlingTournamentSystem.Web\\BowlingTournamentSystem.Web.csproj|solutionrelative:bowlingtournamentsystem.web\\models\\viewmodels\\createteamviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9BD0E88-6DEF-4D19-A0B1-DD9477D0E70A}|BowlingTournamentSystem.Web\\BowlingTournamentSystem.Web.csproj|c:\\nbcc\\2nd year\\semester 2\\applied software architecture\\bowlingtournamentsystem\\bowlingtournamentsystem.web\\models\\viewmodels\\edittournamentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9BD0E88-6DEF-4D19-A0B1-DD9477D0E70A}|BowlingTournamentSystem.Web\\BowlingTournamentSystem.Web.csproj|solutionrelative:bowlingtournamentsystem.web\\models\\viewmodels\\edittournamentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9BD0E88-6DEF-4D19-A0B1-DD9477D0E70A}|BowlingTournamentSystem.Web\\BowlingTournamentSystem.Web.csproj|c:\\nbcc\\2nd year\\semester 2\\applied software architecture\\bowlingtournamentsystem\\bowlingtournamentsystem.web\\models\\viewmodels\\createtournamentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9BD0E88-6DEF-4D19-A0B1-DD9477D0E70A}|BowlingTournamentSystem.Web\\BowlingTournamentSystem.Web.csproj|solutionrelative:bowlingtournamentsystem.web\\models\\viewmodels\\createtournamentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEE78C9E-1178-497C-BC06-75C70C3DAE80}|BowlingTournamentSystem.App\\BowlingTournamentSystem.App.csproj|c:\\nbcc\\2nd year\\semester 2\\applied software architecture\\bowlingtournamentsystem\\bowlingtournamentsystem.app\\domain\\services\\registrationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEE78C9E-1178-497C-BC06-75C70C3DAE80}|BowlingTournamentSystem.App\\BowlingTournamentSystem.App.csproj|solutionrelative:bowlingtournamentsystem.app\\domain\\services\\registrationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEE78C9E-1178-497C-BC06-75C70C3DAE80}|BowlingTournamentSystem.App\\BowlingTournamentSystem.App.csproj|c:\\nbcc\\2nd year\\semester 2\\applied software architecture\\bowlingtournamentsystem\\bowlingtournamentsystem.app\\domain\\services\\iregistrationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEE78C9E-1178-497C-BC06-75C70C3DAE80}|BowlingTournamentSystem.App\\BowlingTournamentSystem.App.csproj|solutionrelative:bowlingtournamentsystem.app\\domain\\services\\iregistrationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEE78C9E-1178-497C-BC06-75C70C3DAE80}|BowlingTournamentSystem.App\\BowlingTournamentSystem.App.csproj|c:\\nbcc\\2nd year\\semester 2\\applied software architecture\\bowlingtournamentsystem\\bowlingtournamentsystem.app\\domain\\services\\itournamentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEE78C9E-1178-497C-BC06-75C70C3DAE80}|BowlingTournamentSystem.App\\BowlingTournamentSystem.App.csproj|solutionrelative:bowlingtournamentsystem.app\\domain\\services\\itournamentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEE78C9E-1178-497C-BC06-75C70C3DAE80}|BowlingTournamentSystem.App\\BowlingTournamentSystem.App.csproj|c:\\nbcc\\2nd year\\semester 2\\applied software architecture\\bowlingtournamentsystem\\bowlingtournamentsystem.app\\domain\\services\\teamservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEE78C9E-1178-497C-BC06-75C70C3DAE80}|BowlingTournamentSystem.App\\BowlingTournamentSystem.App.csproj|solutionrelative:bowlingtournamentsystem.app\\domain\\services\\teamservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEE78C9E-1178-497C-BC06-75C70C3DAE80}|BowlingTournamentSystem.App\\BowlingTournamentSystem.App.csproj|c:\\nbcc\\2nd year\\semester 2\\applied software architecture\\bowlingtournamentsystem\\bowlingtournamentsystem.app\\domain\\services\\iteamservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEE78C9E-1178-497C-BC06-75C70C3DAE80}|BowlingTournamentSystem.App\\BowlingTournamentSystem.App.csproj|solutionrelative:bowlingtournamentsystem.app\\domain\\services\\iteamservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEE78C9E-1178-497C-BC06-75C70C3DAE80}|BowlingTournamentSystem.App\\BowlingTournamentSystem.App.csproj|c:\\nbcc\\2nd year\\semester 2\\applied software architecture\\bowlingtournamentsystem\\bowlingtournamentsystem.app\\persistence\\repositories\\registrationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEE78C9E-1178-497C-BC06-75C70C3DAE80}|BowlingTournamentSystem.App\\BowlingTournamentSystem.App.csproj|solutionrelative:bowlingtournamentsystem.app\\persistence\\repositories\\registrationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEE78C9E-1178-497C-BC06-75C70C3DAE80}|BowlingTournamentSystem.App\\BowlingTournamentSystem.App.csproj|c:\\nbcc\\2nd year\\semester 2\\applied software architecture\\bowlingtournamentsystem\\bowlingtournamentsystem.app\\domain\\interfaces\\iregistrationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEE78C9E-1178-497C-BC06-75C70C3DAE80}|BowlingTournamentSystem.App\\BowlingTournamentSystem.App.csproj|solutionrelative:bowlingtournamentsystem.app\\domain\\interfaces\\iregistrationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEE78C9E-1178-497C-BC06-75C70C3DAE80}|BowlingTournamentSystem.App\\BowlingTournamentSystem.App.csproj|c:\\nbcc\\2nd year\\semester 2\\applied software architecture\\bowlingtournamentsystem\\bowlingtournamentsystem.app\\persistence\\repositories\\tournamentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEE78C9E-1178-497C-BC06-75C70C3DAE80}|BowlingTournamentSystem.App\\BowlingTournamentSystem.App.csproj|solutionrelative:bowlingtournamentsystem.app\\persistence\\repositories\\tournamentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEE78C9E-1178-497C-BC06-75C70C3DAE80}|BowlingTournamentSystem.App\\BowlingTournamentSystem.App.csproj|c:\\nbcc\\2nd year\\semester 2\\applied software architecture\\bowlingtournamentsystem\\bowlingtournamentsystem.app\\domain\\interfaces\\itournamentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEE78C9E-1178-497C-BC06-75C70C3DAE80}|BowlingTournamentSystem.App\\BowlingTournamentSystem.App.csproj|solutionrelative:bowlingtournamentsystem.app\\domain\\interfaces\\itournamentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEE78C9E-1178-497C-BC06-75C70C3DAE80}|BowlingTournamentSystem.App\\BowlingTournamentSystem.App.csproj|c:\\nbcc\\2nd year\\semester 2\\applied software architecture\\bowlingtournamentsystem\\bowlingtournamentsystem.app\\domain\\entities\\tournament.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEE78C9E-1178-497C-BC06-75C70C3DAE80}|BowlingTournamentSystem.App\\BowlingTournamentSystem.App.csproj|solutionrelative:bowlingtournamentsystem.app\\domain\\entities\\tournament.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEE78C9E-1178-497C-BC06-75C70C3DAE80}|BowlingTournamentSystem.App\\BowlingTournamentSystem.App.csproj|c:\\nbcc\\2nd year\\semester 2\\applied software architecture\\bowlingtournamentsystem\\bowlingtournamentsystem.app\\domain\\entities\\divisioncapacity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEE78C9E-1178-497C-BC06-75C70C3DAE80}|BowlingTournamentSystem.App\\BowlingTournamentSystem.App.csproj|solutionrelative:bowlingtournamentsystem.app\\domain\\entities\\divisioncapacity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEE78C9E-1178-497C-BC06-75C70C3DAE80}|BowlingTournamentSystem.App\\BowlingTournamentSystem.App.csproj|c:\\nbcc\\2nd year\\semester 2\\applied software architecture\\bowlingtournamentsystem\\bowlingtournamentsystem.app\\domain\\entities\\tournamentregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEE78C9E-1178-497C-BC06-75C70C3DAE80}|BowlingTournamentSystem.App\\BowlingTournamentSystem.App.csproj|solutionrelative:bowlingtournamentsystem.app\\domain\\entities\\tournamentregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEE78C9E-1178-497C-BC06-75C70C3DAE80}|BowlingTournamentSystem.App\\BowlingTournamentSystem.App.csproj|c:\\nbcc\\2nd year\\semester 2\\applied software architecture\\bowlingtournamentsystem\\bowlingtournamentsystem.app\\domain\\entities\\team.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEE78C9E-1178-497C-BC06-75C70C3DAE80}|BowlingTournamentSystem.App\\BowlingTournamentSystem.App.csproj|solutionrelative:bowlingtournamentsystem.app\\domain\\entities\\team.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEE78C9E-1178-497C-BC06-75C70C3DAE80}|BowlingTournamentSystem.App\\BowlingTournamentSystem.App.csproj|c:\\nbcc\\2nd year\\semester 2\\applied software architecture\\bowlingtournamentsystem\\bowlingtournamentsystem.app\\domain\\results\\registrationresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEE78C9E-1178-497C-BC06-75C70C3DAE80}|BowlingTournamentSystem.App\\BowlingTournamentSystem.App.csproj|solutionrelative:bowlingtournamentsystem.app\\domain\\results\\registrationresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9BD0E88-6DEF-4D19-A0B1-DD9477D0E70A}|BowlingTournamentSystem.Web\\BowlingTournamentSystem.Web.csproj|c:\\nbcc\\2nd year\\semester 2\\applied software architecture\\bowlingtournamentsystem\\bowlingtournamentsystem.web\\views\\tournament\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D9BD0E88-6DEF-4D19-A0B1-DD9477D0E70A}|BowlingTournamentSystem.Web\\BowlingTournamentSystem.Web.csproj|solutionrelative:bowlingtournamentsystem.web\\views\\tournament\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.Web\\Views\\Team\\Create.cshtml",
+              "RelativeDocumentMoniker": "BowlingTournamentSystem.Web\\Views\\Team\\Create.cshtml",
+              "ToolTip": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.Web\\Views\\Team\\Create.cshtml",
+              "RelativeToolTip": "BowlingTournamentSystem.Web\\Views\\Team\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-13T13:32:16.598Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GetTournamentSummaryQuery.cs",
+              "DocumentMoniker": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.App\\Persistence\\Queries\\GetTournamentSummaryQuery.cs",
+              "RelativeDocumentMoniker": "BowlingTournamentSystem.App\\Persistence\\Queries\\GetTournamentSummaryQuery.cs",
+              "ToolTip": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.App\\Persistence\\Queries\\GetTournamentSummaryQuery.cs",
+              "RelativeToolTip": "BowlingTournamentSystem.App\\Persistence\\Queries\\GetTournamentSummaryQuery.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAAwFkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T13:29:55.456Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.Web\\Program.cs",
+              "RelativeDocumentMoniker": "BowlingTournamentSystem.Web\\Program.cs",
+              "ToolTip": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.Web\\Program.cs",
+              "RelativeToolTip": "BowlingTournamentSystem.Web\\Program.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAuwEEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T10:22:27.957Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TournamentService.cs",
+              "DocumentMoniker": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.App\\Domain\\Services\\TournamentService.cs",
+              "RelativeDocumentMoniker": "BowlingTournamentSystem.App\\Domain\\Services\\TournamentService.cs",
+              "ToolTip": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.App\\Domain\\Services\\TournamentService.cs",
+              "RelativeToolTip": "BowlingTournamentSystem.App\\Domain\\Services\\TournamentService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAABsAAABeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T13:23:45.233Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GetTournamentDetailsQuery.cs",
+              "DocumentMoniker": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.App\\Persistence\\Queries\\GetTournamentDetailsQuery.cs",
+              "RelativeDocumentMoniker": "BowlingTournamentSystem.App\\Persistence\\Queries\\GetTournamentDetailsQuery.cs",
+              "ToolTip": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.App\\Persistence\\Queries\\GetTournamentDetailsQuery.cs",
+              "RelativeToolTip": "BowlingTournamentSystem.App\\Persistence\\Queries\\GetTournamentDetailsQuery.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAuwG0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T07:39:45.122Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Summary.cshtml",
+              "DocumentMoniker": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.Web\\Views\\Tournament\\Summary.cshtml",
+              "RelativeDocumentMoniker": "BowlingTournamentSystem.Web\\Views\\Tournament\\Summary.cshtml",
+              "ToolTip": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.Web\\Views\\Tournament\\Summary.cshtml",
+              "RelativeToolTip": "BowlingTournamentSystem.Web\\Views\\Tournament\\Summary.cshtml",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAwwFgAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-13T13:33:25.718Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "RegistrationController.cs",
+              "DocumentMoniker": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.Web\\Controllers\\RegistrationController.cs",
+              "RelativeDocumentMoniker": "BowlingTournamentSystem.Web\\Controllers\\RegistrationController.cs",
+              "ToolTip": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.Web\\Controllers\\RegistrationController.cs",
+              "RelativeToolTip": "BowlingTournamentSystem.Web\\Controllers\\RegistrationController.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAwwIEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T13:30:55.636Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.Web\\Views\\Tournament\\Edit.cshtml",
+              "RelativeDocumentMoniker": "BowlingTournamentSystem.Web\\Views\\Tournament\\Edit.cshtml",
+              "ToolTip": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.Web\\Views\\Tournament\\Edit.cshtml",
+              "RelativeToolTip": "BowlingTournamentSystem.Web\\Views\\Tournament\\Edit.cshtml",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAqwGMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-13T13:31:32.892Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.Web\\Views\\Team\\Edit.cshtml",
+              "RelativeDocumentMoniker": "BowlingTournamentSystem.Web\\Views\\Team\\Edit.cshtml",
+              "ToolTip": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.Web\\Views\\Team\\Edit.cshtml",
+              "RelativeToolTip": "BowlingTournamentSystem.Web\\Views\\Team\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-13T13:32:25.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Registrations.cshtml",
+              "DocumentMoniker": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.Web\\Views\\Tournament\\Registrations.cshtml",
+              "RelativeDocumentMoniker": "BowlingTournamentSystem.Web\\Views\\Tournament\\Registrations.cshtml",
+              "ToolTip": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.Web\\Views\\Tournament\\Registrations.cshtml",
+              "RelativeToolTip": "BowlingTournamentSystem.Web\\Views\\Tournament\\Registrations.cshtml",
+              "ViewState": "AgIAADcAAAAAAAAAAAAqwGkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-13T13:32:59.876Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Waitlist.cshtml",
+              "DocumentMoniker": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.Web\\Views\\Tournament\\Waitlist.cshtml",
+              "RelativeDocumentMoniker": "BowlingTournamentSystem.Web\\Views\\Tournament\\Waitlist.cshtml",
+              "ToolTip": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.Web\\Views\\Tournament\\Waitlist.cshtml",
+              "RelativeToolTip": "BowlingTournamentSystem.Web\\Views\\Tournament\\Waitlist.cshtml",
+              "ViewState": "AgIAABEAAAAAAAAAAAAqwEMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-13T13:33:36.732Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.App\\Persistence\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "BowlingTournamentSystem.App\\Persistence\\AppDbContext.cs",
+              "ToolTip": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.App\\Persistence\\AppDbContext.cs",
+              "RelativeToolTip": "BowlingTournamentSystem.App\\Persistence\\AppDbContext.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAwwFgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T13:34:21.162Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IGetTournamentSummaryQuery.cs",
+              "DocumentMoniker": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.App\\Queries\\IGetTournamentSummaryQuery.cs",
+              "RelativeDocumentMoniker": "BowlingTournamentSystem.App\\Queries\\IGetTournamentSummaryQuery.cs",
+              "ToolTip": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.App\\Queries\\IGetTournamentSummaryQuery.cs",
+              "RelativeToolTip": "BowlingTournamentSystem.App\\Queries\\IGetTournamentSummaryQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T13:29:47.98Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "TournamentController.cs",
+              "DocumentMoniker": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.Web\\Controllers\\TournamentController.cs",
+              "RelativeDocumentMoniker": "BowlingTournamentSystem.Web\\Controllers\\TournamentController.cs",
+              "ToolTip": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.Web\\Controllers\\TournamentController.cs",
+              "RelativeToolTip": "BowlingTournamentSystem.Web\\Controllers\\TournamentController.cs",
+              "ViewState": "AgIAAI0AAAAAAAAAAAAwwL8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T11:45:54.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.Web\\Views\\Tournament\\Create.cshtml",
+              "RelativeDocumentMoniker": "BowlingTournamentSystem.Web\\Views\\Tournament\\Create.cshtml",
+              "ToolTip": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.Web\\Views\\Tournament\\Create.cshtml",
+              "RelativeToolTip": "BowlingTournamentSystem.Web\\Views\\Tournament\\Create.cshtml",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAwwGMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-13T11:14:02.528Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.Web\\Views\\Registration\\Register.cshtml",
+              "RelativeDocumentMoniker": "BowlingTournamentSystem.Web\\Views\\Registration\\Register.cshtml",
+              "ToolTip": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.Web\\Views\\Registration\\Register.cshtml",
+              "RelativeToolTip": "BowlingTournamentSystem.Web\\Views\\Registration\\Register.cshtml",
+              "ViewState": "AgIAABMAAAAAAAAAAAAqwEcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-30T08:45:31.81Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "GetRegistrationsListQuery.cs",
+              "DocumentMoniker": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.App\\Persistence\\Queries\\GetRegistrationsListQuery.cs",
+              "RelativeDocumentMoniker": "BowlingTournamentSystem.App\\Persistence\\Queries\\GetRegistrationsListQuery.cs",
+              "ToolTip": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.App\\Persistence\\Queries\\GetRegistrationsListQuery.cs",
+              "RelativeToolTip": "BowlingTournamentSystem.App\\Persistence\\Queries\\GetRegistrationsListQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T13:29:37.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.Web\\Views\\Tournament\\Details.cshtml",
+              "RelativeDocumentMoniker": "BowlingTournamentSystem.Web\\Views\\Tournament\\Details.cshtml",
+              "ToolTip": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.Web\\Views\\Tournament\\Details.cshtml",
+              "RelativeToolTip": "BowlingTournamentSystem.Web\\Views\\Tournament\\Details.cshtml",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAqwJEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-30T07:40:23.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IGetRegistrationsListQuery.cs",
+              "DocumentMoniker": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.App\\Queries\\IGetRegistrationsListQuery.cs",
+              "RelativeDocumentMoniker": "BowlingTournamentSystem.App\\Queries\\IGetRegistrationsListQuery.cs",
+              "ToolTip": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.App\\Queries\\IGetRegistrationsListQuery.cs",
+              "RelativeToolTip": "BowlingTournamentSystem.App\\Queries\\IGetRegistrationsListQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T13:29:29.2Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IGetTournamentDetailsQuery.cs",
+              "DocumentMoniker": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.App\\Queries\\IGetTournamentDetailsQuery.cs",
+              "RelativeDocumentMoniker": "BowlingTournamentSystem.App\\Queries\\IGetTournamentDetailsQuery.cs",
+              "ToolTip": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.App\\Queries\\IGetTournamentDetailsQuery.cs",
+              "RelativeToolTip": "BowlingTournamentSystem.App\\Queries\\IGetTournamentDetailsQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T13:28:51.131Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "TeamController.cs",
+              "DocumentMoniker": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.Web\\Controllers\\TeamController.cs",
+              "RelativeDocumentMoniker": "BowlingTournamentSystem.Web\\Controllers\\TeamController.cs",
+              "ToolTip": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.Web\\Controllers\\TeamController.cs",
+              "RelativeToolTip": "BowlingTournamentSystem.Web\\Controllers\\TeamController.cs",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAwwJQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T11:06:19.696Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "TournamentSummaryViewModel.cs",
+              "DocumentMoniker": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.App\\ViewModel\\TournamentSummaryViewModel.cs",
+              "RelativeDocumentMoniker": "BowlingTournamentSystem.App\\ViewModel\\TournamentSummaryViewModel.cs",
+              "ToolTip": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.App\\ViewModel\\TournamentSummaryViewModel.cs",
+              "RelativeToolTip": "BowlingTournamentSystem.App\\ViewModel\\TournamentSummaryViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T13:28:34.932Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "RegistrationListViewModel.cs",
+              "DocumentMoniker": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.App\\ViewModel\\RegistrationListViewModel.cs",
+              "RelativeDocumentMoniker": "BowlingTournamentSystem.App\\ViewModel\\RegistrationListViewModel.cs",
+              "ToolTip": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.App\\ViewModel\\RegistrationListViewModel.cs",
+              "RelativeToolTip": "BowlingTournamentSystem.App\\ViewModel\\RegistrationListViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T13:28:25.739Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "WaitlistViewModel.cs",
+              "DocumentMoniker": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.App\\ViewModel\\WaitlistViewModel.cs",
+              "RelativeDocumentMoniker": "BowlingTournamentSystem.App\\ViewModel\\WaitlistViewModel.cs",
+              "ToolTip": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.App\\ViewModel\\WaitlistViewModel.cs",
+              "RelativeToolTip": "BowlingTournamentSystem.App\\ViewModel\\WaitlistViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T13:28:16.236Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "RegisteredTeamViewModel.cs",
+              "DocumentMoniker": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.App\\ViewModel\\RegisteredTeamViewModel.cs",
+              "RelativeDocumentMoniker": "BowlingTournamentSystem.App\\ViewModel\\RegisteredTeamViewModel.cs",
+              "ToolTip": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.App\\ViewModel\\RegisteredTeamViewModel.cs",
+              "RelativeToolTip": "BowlingTournamentSystem.App\\ViewModel\\RegisteredTeamViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T13:28:05.057Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "TournamentDetailsViewModel.cs",
+              "DocumentMoniker": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.App\\ViewModel\\TournamentDetailsViewModel.cs",
+              "RelativeDocumentMoniker": "BowlingTournamentSystem.App\\ViewModel\\TournamentDetailsViewModel.cs",
+              "ToolTip": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.App\\ViewModel\\TournamentDetailsViewModel.cs",
+              "RelativeToolTip": "BowlingTournamentSystem.App\\ViewModel\\TournamentDetailsViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T13:27:50.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "RegisterTeamViewModel.cs",
+              "DocumentMoniker": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.Web\\Models\\ViewModels\\RegisterTeamViewModel.cs",
+              "RelativeDocumentMoniker": "BowlingTournamentSystem.Web\\Models\\ViewModels\\RegisterTeamViewModel.cs",
+              "ToolTip": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.Web\\Models\\ViewModels\\RegisterTeamViewModel.cs",
+              "RelativeToolTip": "BowlingTournamentSystem.Web\\Models\\ViewModels\\RegisterTeamViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T13:27:33.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "EditTournamentViewModel.cs",
+              "DocumentMoniker": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.Web\\Models\\ViewModels\\EditTournamentViewModel.cs",
+              "RelativeDocumentMoniker": "BowlingTournamentSystem.Web\\Models\\ViewModels\\EditTournamentViewModel.cs",
+              "ToolTip": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.Web\\Models\\ViewModels\\EditTournamentViewModel.cs",
+              "RelativeToolTip": "BowlingTournamentSystem.Web\\Models\\ViewModels\\EditTournamentViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T13:27:03.104Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "IRegistrationService.cs",
+              "DocumentMoniker": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.App\\Domain\\Services\\IRegistrationService.cs",
+              "RelativeDocumentMoniker": "BowlingTournamentSystem.App\\Domain\\Services\\IRegistrationService.cs",
+              "ToolTip": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.App\\Domain\\Services\\IRegistrationService.cs",
+              "RelativeToolTip": "BowlingTournamentSystem.App\\Domain\\Services\\IRegistrationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T13:24:00.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ITournamentService.cs",
+              "DocumentMoniker": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.App\\Domain\\Services\\ITournamentService.cs",
+              "RelativeDocumentMoniker": "BowlingTournamentSystem.App\\Domain\\Services\\ITournamentService.cs",
+              "ToolTip": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.App\\Domain\\Services\\ITournamentService.cs",
+              "RelativeToolTip": "BowlingTournamentSystem.App\\Domain\\Services\\ITournamentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T13:23:37.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "RegistrationService.cs",
+              "DocumentMoniker": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.App\\Domain\\Services\\RegistrationService.cs",
+              "RelativeDocumentMoniker": "BowlingTournamentSystem.App\\Domain\\Services\\RegistrationService.cs",
+              "ToolTip": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.App\\Domain\\Services\\RegistrationService.cs",
+              "RelativeToolTip": "BowlingTournamentSystem.App\\Domain\\Services\\RegistrationService.cs",
+              "ViewState": "AgIAAJMAAAAAAAAAAAAwwMUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T10:21:21.148Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "CreateTournamentViewModel.cs",
+              "DocumentMoniker": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.Web\\Models\\ViewModels\\CreateTournamentViewModel.cs",
+              "RelativeDocumentMoniker": "BowlingTournamentSystem.Web\\Models\\ViewModels\\CreateTournamentViewModel.cs",
+              "ToolTip": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.Web\\Models\\ViewModels\\CreateTournamentViewModel.cs",
+              "RelativeToolTip": "BowlingTournamentSystem.Web\\Models\\ViewModels\\CreateTournamentViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T12:14:29.212Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "CreateTeamViewModel.cs",
+              "DocumentMoniker": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.Web\\Models\\ViewModels\\CreateTeamViewModel.cs",
+              "RelativeDocumentMoniker": "BowlingTournamentSystem.Web\\Models\\ViewModels\\CreateTeamViewModel.cs",
+              "ToolTip": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.Web\\Models\\ViewModels\\CreateTeamViewModel.cs",
+              "RelativeToolTip": "BowlingTournamentSystem.Web\\Models\\ViewModels\\CreateTeamViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T11:05:10.482Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "EditTeamViewModel.cs",
+              "DocumentMoniker": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.Web\\Models\\ViewModels\\EditTeamViewModel.cs",
+              "RelativeDocumentMoniker": "BowlingTournamentSystem.Web\\Models\\ViewModels\\EditTeamViewModel.cs",
+              "ToolTip": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.Web\\Models\\ViewModels\\EditTeamViewModel.cs",
+              "RelativeToolTip": "BowlingTournamentSystem.Web\\Models\\ViewModels\\EditTeamViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T11:05:39.366Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "TeamService.cs",
+              "DocumentMoniker": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.App\\Domain\\Services\\TeamService.cs",
+              "RelativeDocumentMoniker": "BowlingTournamentSystem.App\\Domain\\Services\\TeamService.cs",
+              "ToolTip": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.App\\Domain\\Services\\TeamService.cs",
+              "RelativeToolTip": "BowlingTournamentSystem.App\\Domain\\Services\\TeamService.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAwwHMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T13:23:28.157Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ITeamService.cs",
+              "DocumentMoniker": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.App\\Domain\\Services\\ITeamService.cs",
+              "RelativeDocumentMoniker": "BowlingTournamentSystem.App\\Domain\\Services\\ITeamService.cs",
+              "ToolTip": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.App\\Domain\\Services\\ITeamService.cs",
+              "RelativeToolTip": "BowlingTournamentSystem.App\\Domain\\Services\\ITeamService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T13:23:19.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "RegistrationRepository.cs",
+              "DocumentMoniker": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.App\\Persistence\\Repositories\\RegistrationRepository.cs",
+              "RelativeDocumentMoniker": "BowlingTournamentSystem.App\\Persistence\\Repositories\\RegistrationRepository.cs",
+              "ToolTip": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.App\\Persistence\\Repositories\\RegistrationRepository.cs",
+              "RelativeToolTip": "BowlingTournamentSystem.App\\Persistence\\Repositories\\RegistrationRepository.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAxwJoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T13:22:57.406Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "IRegistrationRepository.cs",
+              "DocumentMoniker": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.App\\Domain\\Interfaces\\IRegistrationRepository.cs",
+              "RelativeDocumentMoniker": "BowlingTournamentSystem.App\\Domain\\Interfaces\\IRegistrationRepository.cs",
+              "ToolTip": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.App\\Domain\\Interfaces\\IRegistrationRepository.cs",
+              "RelativeToolTip": "BowlingTournamentSystem.App\\Domain\\Interfaces\\IRegistrationRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T13:22:46.864Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "TournamentRegistration.cs",
+              "DocumentMoniker": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.App\\Domain\\Entities\\TournamentRegistration.cs",
+              "RelativeDocumentMoniker": "BowlingTournamentSystem.App\\Domain\\Entities\\TournamentRegistration.cs",
+              "ToolTip": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.App\\Domain\\Entities\\TournamentRegistration.cs",
+              "RelativeToolTip": "BowlingTournamentSystem.App\\Domain\\Entities\\TournamentRegistration.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAwwDUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T13:21:09.078Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "RegistrationResult.cs",
+              "DocumentMoniker": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.App\\Domain\\Results\\RegistrationResult.cs",
+              "RelativeDocumentMoniker": "BowlingTournamentSystem.App\\Domain\\Results\\RegistrationResult.cs",
+              "ToolTip": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.App\\Domain\\Results\\RegistrationResult.cs",
+              "RelativeToolTip": "BowlingTournamentSystem.App\\Domain\\Results\\RegistrationResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T10:25:51.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Tournament.cs",
+              "DocumentMoniker": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.App\\Domain\\Entities\\Tournament.cs",
+              "RelativeDocumentMoniker": "BowlingTournamentSystem.App\\Domain\\Entities\\Tournament.cs",
+              "ToolTip": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.App\\Domain\\Entities\\Tournament.cs",
+              "RelativeToolTip": "BowlingTournamentSystem.App\\Domain\\Entities\\Tournament.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T10:17:13.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "TournamentRepository.cs",
+              "DocumentMoniker": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.App\\Persistence\\Repositories\\TournamentRepository.cs",
+              "RelativeDocumentMoniker": "BowlingTournamentSystem.App\\Persistence\\Repositories\\TournamentRepository.cs",
+              "ToolTip": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.App\\Persistence\\Repositories\\TournamentRepository.cs",
+              "RelativeToolTip": "BowlingTournamentSystem.App\\Persistence\\Repositories\\TournamentRepository.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAwwGkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T10:19:35.906Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "ITournamentRepository.cs",
+              "DocumentMoniker": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.App\\Domain\\Interfaces\\ITournamentRepository.cs",
+              "RelativeDocumentMoniker": "BowlingTournamentSystem.App\\Domain\\Interfaces\\ITournamentRepository.cs",
+              "ToolTip": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.App\\Domain\\Interfaces\\ITournamentRepository.cs",
+              "RelativeToolTip": "BowlingTournamentSystem.App\\Domain\\Interfaces\\ITournamentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T10:18:40.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "DivisionCapacity.cs",
+              "DocumentMoniker": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.App\\Domain\\Entities\\DivisionCapacity.cs",
+              "RelativeDocumentMoniker": "BowlingTournamentSystem.App\\Domain\\Entities\\DivisionCapacity.cs",
+              "ToolTip": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.App\\Domain\\Entities\\DivisionCapacity.cs",
+              "RelativeToolTip": "BowlingTournamentSystem.App\\Domain\\Entities\\DivisionCapacity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T10:16:35.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Team.cs",
+              "DocumentMoniker": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.App\\Domain\\Entities\\Team.cs",
+              "RelativeDocumentMoniker": "BowlingTournamentSystem.App\\Domain\\Entities\\Team.cs",
+              "ToolTip": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.App\\Domain\\Entities\\Team.cs",
+              "RelativeToolTip": "BowlingTournamentSystem.App\\Domain\\Entities\\Team.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T10:18:08.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.Web\\Views\\Tournament\\Index.cshtml",
+              "RelativeDocumentMoniker": "BowlingTournamentSystem.Web\\Views\\Tournament\\Index.cshtml",
+              "ToolTip": "C:\\NBCC\\2nd Year\\Semester 2\\Applied Software Architecture\\BowlingTournamentSystem\\BowlingTournamentSystem.Web\\Views\\Tournament\\Index.cshtml",
+              "RelativeToolTip": "BowlingTournamentSystem.Web\\Views\\Tournament\\Index.cshtml",
+              "ViewState": "AgIAACsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-30T12:48:06.126Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
